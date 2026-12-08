@@ -30,7 +30,7 @@ sudo apt install libwayland-server0
 bindings described in `docs/ROADMAP.md`. Generate them with `jextract`:
 
 ```bash
-sudo apt install libwlroots-dev libwayland-dev libxkbcommon-dev \
+sudo apt install libwlroots-0.19-dev libwayland-dev libxkbcommon-dev \
                  libinput-dev libdrm-dev libgbm-dev libegl-dev libseat-dev
 # jextract: https://jdk.java.net/jextract/ (not bundled with the JDK)
 scripts/generate-bindings.sh

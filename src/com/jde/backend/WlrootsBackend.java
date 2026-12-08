@@ -52,9 +52,11 @@ public final class WlrootsBackend implements Backend {
                 scripts/run.sh --backend=headless
 
             To build the real backend:
-              1. sudo apt install libwlroots-dev libwayland-dev \\
+              1. sudo apt install libwlroots-0.19-dev libwayland-dev \\
                                 libxkbcommon-dev libinput-dev libdrm-dev libgbm-dev \\
                                 libegl-dev libseat-dev
+                 (the wlroots package name is versioned; check with
+                  apt-cache search wlroots)
               2. Generate FFM bindings from the installed wlroots headers:
                      scripts/generate-bindings.sh
               3. Implement WlrootsBackend against the generated bindings.

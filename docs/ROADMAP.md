@@ -26,8 +26,10 @@ and signal offsets change between releases, so do not hard-code them.
 
 **Chosen approach: `jextract`** (pure Java FFM, no C shim).
 
-- Install dev packages: `libwlroots-dev libwayland-dev libxkbcommon-dev
-  libinput-dev libdrm-dev libgbm-dev libegl-dev libseat-dev`.
+- Install dev packages (the wlroots package is versioned on newer distros):
+  `libwlroots-0.19-dev libwayland-dev libxkbcommon-dev
+  libinput-dev libdrm-dev libgbm-dev libegl-dev libseat-dev`. Check the exact
+  name with `apt-cache search wlroots`.
 - Download the `jextract` build that matches your JDK from
   <https://jdk.java.net/jextract/> (it is not bundled with the JDK).
 - Run:
