@@ -16,6 +16,7 @@ dependencies: the native layer uses the Foreign Function & Memory API.
 scripts/build.sh            # compile -> out/jde-compositor.jar
 scripts/run.sh --doctor     # report Java + native library status
 scripts/run.sh --self-test  # window-manager model tests (no native deps)
+scripts/smoke-test.sh       # start headless + wl_display.sync round-trip
 scripts/run.sh --backend=headless --size=1280x720
 ```
 
